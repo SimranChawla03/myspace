@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pink-primary: #F8CFE0;
+  --color-pink-secondary: #FCE4ED;
+  --color-pink-dark: #D94F89;
+  --color-pink-medium: #E98BB1;
+  --color-surface: #FFFFFF;
+  --color-bg-blush: #FFF5F8;
+  --color-border-pink: #F2D7E2;
+  --color-text-primary: #493641;
+  --color-text-secondary: #927A87;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-quote: "Cormorant Garamond", Georgia, serif;
+
+  --shadow-soft: 0 4px 20px -2px rgba(217, 79, 137, 0.08), 0 2px 8px -1px rgba(73, 54, 65, 0.04);
+  --shadow-card: 0 8px 30px -4px rgba(233, 139, 177, 0.14);
+  --shadow-button: 0 6px 18px -4px rgba(217, 79, 137, 0.35);
+}
+
+:root {
+  --myspace-primary: #F8CFE0;
+  --myspace-secondary: #FCE4ED;
+  --myspace-dark: #D94F89;
+  --myspace-medium: #E98BB1;
+  --myspace-bg: #FFF5F8;
+  --myspace-border: #F2D7E2;
+  --myspace-text: #493641;
+  --myspace-muted: #927A87;
+}
+
+/* Theme variants unlocked via Settings & Rewards */
+[data-theme="strawberry-milk"] {
+  --myspace-primary: #FAD9E6;
+  --myspace-secondary: #FDEBF2;
+  --myspace-dark: #C83E76;
+  --myspace-bg: #FFF7FA;
+}
+
+[data-theme="rose-quartz"] {
+  --myspace-primary: #F4C7D8;
+  --myspace-secondary: #FAE2EC;
+  --myspace-dark: #B94878;
+  --myspace-bg: #FDF4F8;
+}
+
+[data-theme="peony-cream"] {
+  --myspace-primary: #F9D5E2;
+  --myspace-secondary: #FFF0F5;
+  --myspace-dark: #D94F89;
+  --myspace-bg: #FFFAFC;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--myspace-bg);
+  color: var(--myspace-text);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+.font-quote {
+  font-family: var(--font-quote);
+  font-style: italic;
+}
+
+/* Custom soft scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF5F8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F2D7E2;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E98BB1;
+}
+
+/* FullCalendar soft coquette overrides */
+.fc {
+  --fc-border-color: #F2D7E2;
+  --fc-button-bg-color: #FCE4ED;
+  --fc-button-border-color: #F2D7E2;
+  --fc-button-text-color: #493641;
+  --fc-button-hover-bg-color: #F8CFE0;
+  --fc-button-hover-border-color: #E98BB1;
+  --fc-button-active-bg-color: #D94F89;
+  --fc-button-active-border-color: #D94F89;
+  --fc-today-bg-color: #FFF5F8;
+  --fc-event-bg-color: #D94F89;
+  --fc-event-border-color: #D94F89;
+  font-family: var(--font-sans);
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active,
+.fc .fc-button-primary:not(:disabled):active {
+  color: #FFFFFF;
+}
+
+.fc .fc-toolbar-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  color: #493641;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

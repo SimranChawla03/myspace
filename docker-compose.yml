@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: myspace_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: myspace
+      POSTGRES_PASSWORD: myspace_dev_password
+      POSTGRES_DB: myspace_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - myspace_pg_data:/var/lib/postgresql/data
+
+volumes:
+  myspace_pg_data:
