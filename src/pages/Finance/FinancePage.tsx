@@ -17,7 +17,6 @@ import { Input, Select } from '@/components/common/Input';
 import { Modal } from '@/components/common/Modal';
 import { ProgressBar } from '@/components/common/ProgressRing';
 import { api } from '@/services/api';
-import { useAuthStore } from '@/store/authStore';
 import { useUIStore } from '@/store/uiStore';
 import { formatCurrency, formatDate } from '@/utils/formatters';
 
@@ -41,7 +40,6 @@ interface FinanceOverview {
 
 export function FinancePage() {
   const queryClient = useQueryClient();
-  const token = useAuthStore((s) => s.token);
   const addToast = useUIStore((s) => s.addToast);
 
   const [txModal, setTxModal] = useState(false);
@@ -105,16 +103,22 @@ export function FinancePage() {
   });
 
   const handleExportCsv = async () => {
-    const res = await fetch('/api/finance/export', {
-      headers: { Authorization: `Bearer ${token}` },
-    });
-    const blob = await res.blob();
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = 'myspace-finance.csv';
-    a.click();
-    URL.revokeObjectURL(url);
+    try {
+      const csvText = await api.get<string>('/finance/export');
+      const blob = new Blob([csvText], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'myspace-finance.csv';
+      a.click();
+      URL.revokeObjectURL(url);
+    } catch (err) {
+      addToast({
+        title: 'CSV export failed',
+        description: (err as Error).message,
+        variant: 'error',
+      });
+    }
   };
 
   const txs = data?.transactions || [];
