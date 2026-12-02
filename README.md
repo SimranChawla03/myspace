@@ -1,8 +1,10 @@
 # MySpace ୨୧ — Your Life, Your Goals, Your Little World
 
-\<p align="center">   \<strong>A personal productivity and lifestyle management platform.\</strong>   \<br/>   Organize your goals, manage your routines, track your progress, and bring different areas of your life together in one place. \</p>
+**A Personal Productivity and Lifestyle Management Platform**
 
-\<p align="center">   \<a href="[https://myspace-kohl-delta.vercel.app/](https://myspace-kohl-delta.vercel.app/)">Live Demo\</a> •   \<a href="[https://github.com/SimranChawla03/myspace](https://github.com/SimranChawla03/myspace)">GitHub Repository\</a> •   \<a href="[https://myspace-t7io.onrender.com/api/health](https://myspace-t7io.onrender.com/api/health)">Backend API\</a> \</p>
+Organize your goals, manage your routines, track your progress, and bring different areas of your life together in one place.
+
+[Live Demo](https://myspace-kohl-delta.vercel.app/) | [GitHub Repository](https://github.com/SimranChawla03/myspace) | [Backend API](https://myspace-t7io.onrender.com/api/health)
 
 ---
 
@@ -19,7 +21,6 @@ The application combines productivity tools with personal progress tracking in a
 ## Features
 
 ### Productivity & Organization
-
 - **Dashboard:** Centralized overview of daily activities and progress.
 - **Task Management:** Create, organize, update, and track tasks.
 - **Calendar:** Organize activities and important dates.
@@ -28,7 +29,6 @@ The application combines productivity tools with personal progress tracking in a
 - **Quick Add:** Quickly add activities from the application interface.
 
 ### Personal Growth
-
 - **Goals:** Set personal goals, track progress, and manage milestones.
 - **Habits:** Build routines, record daily completion, and monitor streaks.
 - **Vision Board:** Keep personal aspirations and inspiration organized.
@@ -36,7 +36,6 @@ The application combines productivity tools with personal progress tracking in a
 - **Rewards:** Track achievements and personal milestones.
 
 ### Lifestyle Management
-
 - **Fitness:** Organize fitness activities and monitor progress.
 - **Study Room:** Manage study-related activities.
 - **Career:** Organize career development and professional goals.
@@ -48,7 +47,6 @@ The application combines productivity tools with personal progress tracking in a
 - **Wishlist:** Maintain a list of desired items.
 
 ### Application Management
-
 - User authentication and protected application access.
 - Personalized settings and preferences.
 - Notifications.
@@ -57,19 +55,19 @@ The application combines productivity tools with personal progress tracking in a
 
 ## Tech Stack
 
-| Layer               | Technologies            |
-| ------------------- | ----------------------- |
-| Frontend            | React, TypeScript, Vite |
-| Styling             | Tailwind CSS            |
-| Backend             | Node.js, Express.js     |
-| Database            | PostgreSQL              |
-| ORM                 | Prisma                  |
-| Authentication      | JWT, bcrypt             |
-| Data Visualization  | Recharts                |
-| Frontend Deployment | Vercel                  |
-| Backend Deployment  | Render                  |
-| Database Hosting    | Neon PostgreSQL         |
-| Version Control     | Git and GitHub          |
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| Styling | Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | PostgreSQL |
+| ORM | Prisma |
+| Authentication | JWT, bcrypt |
+| Data Visualization | Recharts |
+| Frontend Deployment | Vercel |
+| Backend Deployment | Render |
+| Database Hosting | Neon PostgreSQL |
+| Version Control | Git and GitHub |
 
 ## Application Architecture
 
@@ -80,19 +78,19 @@ MySpace follows a client-server architecture.
                    |
                    v
           React + TypeScript
-             (Vercel)
+               (Vercel)
                    |
                    | HTTP / REST API
                    v
           Node.js + Express
-              (Render)
+                (Render)
                    |
                    v
-             Prisma ORM
+              Prisma ORM
                    |
                    v
           PostgreSQL Database
-               (Neon)
+                 (Neon)
 ```
 
 The frontend communicates with the backend through API requests. The Express backend handles application logic, authentication, and database operations using Prisma ORM.
@@ -101,20 +99,20 @@ PostgreSQL stores application data persistently.
 
 ## Live Deployment
 
-| Component   | Platform        | Status    |
-| ----------- | --------------- | --------- |
-| Frontend    | Vercel          | Deployed  |
-| Backend API | Render          | Deployed  |
-| Database    | Neon PostgreSQL | Connected |
+| Component | Platform | Status |
+|---|---|---|
+| Frontend | Vercel | Deployed |
+| Backend API | Render | Deployed |
+| Database | Neon PostgreSQL | Connected |
 
-**Live Application:**
-[https://myspace-kohl-delta.vercel.app/](https://myspace-kohl-delta.vercel.app/)
+**Live Application:**  
+https://myspace-kohl-delta.vercel.app/
 
-**Backend Health Check:**
-[https://myspace-t7io.onrender.com/api/health](https://myspace-t7io.onrender.com/api/health)
+**Backend Health Check:**  
+https://myspace-t7io.onrender.com/api/health
 
-**Database Health Check:**
-[https://myspace-t7io.onrender.com/api/health/db](https://myspace-t7io.onrender.com/api/health/db)
+**Database Health Check:**  
+https://myspace-t7io.onrender.com/api/health/db
 
 ## Getting Started Locally
 
@@ -201,17 +199,17 @@ The frontend and backend should be configured to communicate through the local A
 
 ## Useful Commands
 
-| Command                                                  | Purpose                      |
-| -------------------------------------------------------- | ---------------------------- |
-| `npm install`                                            | Install project dependencies |
-| `npm run prisma:generate`                                | Generate Prisma Client       |
-| `npm run build:client`                                   | Build the frontend           |
-| `npm run build:server`                                   | Build the backend            |
-| `npm run build`                                          | Build the application        |
-| `npm run typecheck`                                      | Run TypeScript checks        |
-| `npm test`                                               | Run automated tests          |
-| `npx prisma studio --schema=server/prisma/schema.prisma` | Open Prisma Studio           |
-| `docker compose up -d`                                   | Start local PostgreSQL       |
+| Command | Purpose |
+|---|---|
+| `npm install` | Install project dependencies |
+| `npm run prisma:generate` | Generate Prisma Client |
+| `npm run build:client` | Build the frontend |
+| `npm run build:server` | Build the backend |
+| `npm run build` | Build the application |
+| `npm run typecheck` | Run TypeScript checks |
+| `npm test` | Run automated tests |
+| `npx prisma studio --schema=server/prisma/schema.prisma` | Open Prisma Studio |
+| `docker compose up -d` | Start local PostgreSQL |
 
 ## Production Environment Variables
 
@@ -219,13 +217,13 @@ Configure production environment variables through the hosting platform's enviro
 
 ### Backend — Render
 
-| Variable       | Description                               |
-| -------------- | ----------------------------------------- |
-| `NODE_ENV`     | Set to `production`                       |
-| `DATABASE_URL` | Neon PostgreSQL connection string         |
-| `JWT_SECRET`   | Secure secret used for JWT authentication |
-| `CLIENT_URL`   | Deployed frontend origin                  |
-| `PORT`         | Automatically provided by Render          |
+| Variable | Description |
+|---|---|
+| `NODE_ENV` | Set to `production` |
+| `DATABASE_URL` | Neon PostgreSQL connection string |
+| `JWT_SECRET` | Secure secret used for JWT authentication |
+| `CLIENT_URL` | Deployed frontend origin |
+| `PORT` | Automatically provided by Render |
 
 Optional configuration:
 
@@ -236,8 +234,8 @@ Optional configuration:
 
 ### Frontend — Vercel
 
-| Variable       | Value                                   |
-| -------------- | --------------------------------------- |
+| Variable | Value |
+|---|---|
 | `VITE_API_URL` | `https://myspace-t7io.onrender.com/api` |
 
 Never expose backend secrets in frontend environment variables.
@@ -334,8 +332,6 @@ GitHub: [@SimranChawla03](https://github.com/SimranChawla03)
 
 ---
 
-\<p align="center">
-&#x20; Made with ♡ for building a more organized life.
-&#x20; \<br/>
-&#x20; \<strong>MySpace ୨୧ — Your life, your goals, your little world.\</strong>
-\</p>
+**Made with ♡ for building a more organized life.**
+
+*MySpace ୨୧ — Your life, your goals, your little world.*
